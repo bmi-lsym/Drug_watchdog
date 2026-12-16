@@ -1,0 +1,8 @@
+{
+  "excel_path": "\\\\my-server-or-folder\\sub-foder1\\sub-folder2\\drugs_accounting.xlsx",
+  "whatsapp_group_id": "Paste-WhatsApp-group-ID-here",
+  "check_time": "10:00",
+  "browser_wait_seconds": 30,
+  "close_tab_after_send": true,
+  "tab_close_delay_seconds": 5
+}
